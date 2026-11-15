@@ -1,0 +1,20 @@
+[project]
+name = "finsight-backend"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi", "uvicorn[standard]", "python-multipart",
+  "sqlalchemy>=2", "pydantic>=2", "pydantic-settings",
+  "pymupdf", "openpyxl", "reportlab",
+  "google-genai", "groq",
+]
+
+[dependency-groups]
+dev = ["pytest", "httpx"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
