@@ -1,0 +1,67 @@
+{
+  "apple_fy2024.pdf": {
+    "name": "Apple Inc", "currency": "USD", "unit": "million", "fiscal_year": 2024, "scopes": ["consolidated"], "min_passing_checks": 20,
+    "figures": {"consolidated": {
+      "2024": {"revenue": 391035, "cogs_reported": 210352, "gross_profit_reported": 180683, "rnd": 31370, "sga": 26097, "operating_income": 123216,
+               "other_income_net": 269, "pbt": 123485, "tax": 29749, "pat": 93736, "eps_basic": 6.11, "eps_diluted": 6.08,
+               "opening_cash": 30737, "cf_depreciation": 11445, "cfo": 118254, "capex": -9447, "cfi": 2935, "dividends_paid": -15234,
+               "cff": -121983, "net_change_cash": -794, "closing_cash": 29943, "tax_paid": 26102},
+      "2023": {"revenue": 383285, "operating_income": 114301, "other_income_net": -565, "pbt": 113736, "pat": 96995, "cfo": 110543, "capex": -10959,
+               "cfi": 3705, "dividends_paid": -15025, "cff": -108488, "closing_cash": 30737},
+      "2022": {"revenue": 394328, "operating_income": 119437, "pat": 99803, "cfo": 122151, "capex": -10708, "cfi": -22354, "cff": -110749, "closing_cash": 24977}
+    }},
+    "derived": {"ebit": 123216, "ebitda": 134661, "gross_profit": 180683, "fcf": 108807, "ebit_total": null}
+  },
+  "coke.pdf": {
+    "name": "Coca Cola Co", "currency": "USD", "unit": "million", "fiscal_year": 2023, "scopes": ["consolidated"], "min_passing_checks": 16,
+    "figures": {"consolidated": {
+      "2023": {"revenue": 45754, "cogs_reported": 18520, "gross_profit_reported": 27234, "sga": 13972, "operating_income": 11311, "interest_income": 907,
+               "finance_cost": 1527, "associates_share": 1691, "other_income_net": 570, "pbt": 12952, "tax": 2249, "pat": 10703, "pat_nci": -11,
+               "pat_owners": 10714, "eps_basic": 2.48, "eps_diluted": 2.47, "cf_depreciation": 1128, "cfo": 11599, "capex": -1852, "cfi": -3349,
+               "dividends_paid": -7952, "cff": -8310, "fx_effect": -73, "net_change_cash": -133, "opening_cash": 9825, "closing_cash": 9692},
+      "2022": {"revenue": 43004, "operating_income": 10909, "other_income_net": -262, "pbt": 11686, "pat": 9571, "cfo": 11018, "capex": -1484, "cff": -10250},
+      "2021": {"revenue": 38655, "operating_income": 10308, "pbt": 12425, "pat": 9804, "cfo": 12625, "capex": -1367, "net_change_cash": 2915}
+    }},
+    "derived": {"ebit": 11311, "ebitda": 12439, "gross_profit": 27234, "fcf": 9747}
+  },
+  "srf_fy2024.pdf": {
+    "name": "SRF Limited", "currency": "INR", "unit": "crore", "fiscal_year": 2024, "scopes": ["consolidated", "standalone"], "min_passing_checks": 26,
+    "figures": {"consolidated": {
+      "2024": {"revenue": 13138.52, "other_income": 83.02, "total_income": 13221.54, "materials": 6695.60, "purchases": 118.56, "inventory_change": -105.38,
+               "employee_cost": 935.03, "finance_cost": 302.29, "depreciation": 672.62, "other_expenses": 2910.60, "total_expenses": 11529.32,
+               "pbt": 1692.22, "current_tax": 265.58, "tax": 356.51, "pat": 1335.71, "oci": 21.13, "tci": 1356.84, "eps_basic": 45.06,
+               "ppe": 12845.46, "rou": 276.64, "cwip": 805.33, "intangibles": 119.52, "total_nc_assets": 14832.65, "inventories": 2326.47,
+               "investments_c": 405.58, "receivables": 1942.82, "cash": 399.33, "bank_other": 8.21, "total_c_assets": 5649.29, "total_assets": 20481.94,
+               "share_capital": 297.44, "other_equity": 11181.58, "total_equity": 11479.02, "payables": 2197.76, "total_c_liab": 5480.77,
+               "total_liabilities": 9002.92, "total_equity_liab": 20481.94,
+               "cf_depreciation": 672.62, "tax_paid": -382.56, "cfo": 2093.86, "capex": -2216.93, "cfi": -2227.33, "dividends_paid": -213.71,
+               "interest_paid": -361.24, "cff": -71.70, "fx_effect": -3.48, "net_change_cash": -208.65, "opening_cash": 607.98, "closing_cash": 399.33},
+      "2023": {"revenue": 14870.25, "total_income": 14945.18, "total_expenses": 12121.19, "pbt": 2823.99, "tax": 661.65, "pat": 2162.34, "eps_basic": 72.95,
+               "ppe": 9647.86, "inventories": 2274.29, "cash": 607.98, "total_assets": 18754.52, "total_equity": 10327.05,
+               "cfo": 2901.71, "capex": -2838.18, "cfi": -2961.41, "dividends_paid": -213.32, "cff": 219.58, "net_change_cash": 157.50, "opening_cash": 450.48}
+    }},
+    "derived": {"ebit": 1911.49, "ebitda": 2584.11, "ebit_total": 1994.51, "gross_profit": 6429.74, "fcf": -123.07, "working_capital": 168.52}
+  },
+  "atul_fy2024.pdf": {
+    "name": "Atul Limited", "currency": "INR", "unit": "crore", "fiscal_year": 2024, "scopes": ["consolidated"], "min_passing_checks": 26,
+    "figures": {"consolidated": {
+      "2024": {"pbt": 450.62, "associates_share": 9.70, "cf_depreciation": 242.88, "tax_paid": -107.31, "cfo": 667.46, "capex": -503.88, "cfi": -683.19,
+               "interest_paid": -11.63, "dividends_paid": -73.78, "cff": 37.54, "net_change_cash": 21.81, "opening_cash": 38.05, "fx_effect": 0.40,
+               "closing_cash": 60.26, "finance_cost": 11.08},
+      "2023": {"pbt": 687.84, "associates_share": 3.83, "tax_paid": -193.38, "cfo": 706.69, "capex": -874.68, "cfi": -469.36, "interest_paid": -7.90,
+               "dividends_paid": -96.13, "cff": -257.49, "net_change_cash": -20.16, "opening_cash": 57.69, "fx_effect": 0.52, "closing_cash": 38.05}
+    }},
+    "derived": {"fcf": 163.58, "ebit_total": 452.00}
+  },
+  "kaynes_fy2024.pdf": {
+    "name": "Kaynes Technology India Limited", "currency": "INR", "unit": "million", "fiscal_year": 2024, "scopes": ["consolidated", "standalone"],
+    "min_passing_checks": 24,
+    "figures": {"consolidated": {
+      "2024": {"pbt": 2315.69, "cf_depreciation": 251.41, "tax_paid": -481.13, "cfo": 701.41, "capex": -3825.99, "cfi": -15052.11, "interest_paid": -533.74,
+               "cff": 14285.50, "net_change_cash": -65.20},
+      "2023": {"pbt": 1260.39, "cf_depreciation": 187.41, "tax_paid": -502.82, "cfo": -416.02, "capex": -581.22, "cfi": -4936.51, "interest_paid": -349.36,
+               "cff": 5543.10, "net_change_cash": 190.57}
+    }},
+    "derived": {"fcf": -3124.58}
+  }
+}
