@@ -1,0 +1,126 @@
+@import "tailwindcss";
+@import "@fontsource-variable/libre-franklin";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Ledger paper and ink. Green means "proven", amber "look at this", red "does not add up". */
+:root {
+  --bg: #f2f5f0;
+  --panel: #fcfdfb;
+  --sunk: #e9eee8;
+  --ink: #16211c;
+  --muted: #56655d;
+  --faint: #86938b;
+  --line: #d8e0d9;
+  --rule: #b9c6bd;
+  --accent: #0b5d45;
+  --accent-soft: #dfeee6;
+  --link: #1b4f8f;
+  --red: #b42318;
+  --red-soft: #fbe9e6;
+  --amber: #8a5a00;
+  --amber-soft: #fbf0d3;
+  --marker: rgb(255 208 0 / 0.38);
+  --marker-edge: #c79a00;
+  /* Chart series, in fixed order. Checked for colour-blind separation on this panel colour. Never used for status. */
+  --s1: #257de0;
+  --s2: #f47230;
+  --s3: #00b894;
+  --s4: #f2a600;
+}
+.dark {
+  --bg: #0d1311;
+  --panel: #141c19;
+  --sunk: #0a0f0d;
+  --ink: #e2e9e5;
+  --muted: #9aa9a1;
+  --faint: #6c7b73;
+  --line: #232e29;
+  --rule: #35443c;
+  --accent: #5fc6a0;
+  --accent-soft: #152d26;
+  --link: #8cb6f2;
+  --red: #f28b7f;
+  --red-soft: #3a1c19;
+  --amber: #e3b755;
+  --amber-soft: #33290f;
+  --marker: rgb(255 214 10 / 0.3);
+  --marker-edge: #ffd60a;
+  --s1: #338ced;
+  --s2: #e76624;
+  --s3: #00a888;
+  --s4: #d28e05;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-sunk: var(--sunk);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --color-rule: var(--rule);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-link: var(--link);
+  --color-red: var(--red);
+  --color-red-soft: var(--red-soft);
+  --color-amber: var(--amber);
+  --color-amber-soft: var(--amber-soft);
+  --color-s1: var(--s1);
+  --color-s2: var(--s2);
+  --color-s3: var(--s3);
+  --color-s4: var(--s4);
+  --font-sans: "Libre Franklin Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  color-scheme: light;
+}
+html.dark {
+  color-scheme: dark;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+.num {
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum", "lnum";
+  white-space: nowrap;
+}
+.eyebrow {
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 1px;
+  border-radius: 3px;
+}
+button:not(:disabled),
+select,
+summary,
+label[for] {
+  cursor: pointer;
+}
+.marker {
+  background: var(--marker);
+  box-shadow: 0 0 0 1.5px var(--marker-edge);
+  border-radius: 2px;
+}
+@keyframes pulse-bar {
+  from { background-position: 0 0; }
+  to { background-position: 28px 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
