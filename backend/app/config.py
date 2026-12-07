@@ -1,6 +1,7 @@
 """Settings. Everything is read from the .env file in the project root."""
 from pathlib import Path
 
+from pydantic import field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -11,7 +12,11 @@ class Settings(BaseSettings):
 
     data_dir: Path = ROOT / "data"
     max_upload_mb: int = 150
+    # Browser addresses allowed to call this API. Set FRONTEND_ORIGINS in .env to the
+    # hosted site, comma-separated. Localhost stays in the default for this laptop.
     frontend_origins: list[str] = ["http://localhost:3000", "http://127.0.0.1:3000"]
+    # Host header the API itself answers on. Add the public API hostname when hosting.
+    allowed_hosts: list[str] = ["localhost", "127.0.0.1", "testserver"]
 
     ai_enabled: bool = True
     gemini_api_key: str = ""
@@ -25,6 +30,15 @@ class Settings(BaseSettings):
     groq_tpm: int = 8000            # Groq's free allowance of tokens a minute for this model
     # Groq's free tier allows about 8K tokens a minute, so bigger prompts must not go there.
     groq_max_input_tokens: int = 5500
+
+    @field_validator("frontend_origins", "allowed_hosts", mode="before")
+    @classmethod
+    def _split_list(cls, value):
+        """Accept a JSON list or a comma-separated string from the environment."""
+        if isinstance(value, str) and not value.strip().startswith("["):
+            return [part.strip() for part in value.split(",") if part.strip()]
+        return value
+
     ai_timeout_seconds: int = 120       # for a step that sends page pictures
     ai_text_timeout_seconds: int = 60   # for a text answer
 
